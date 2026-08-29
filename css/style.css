@@ -1,0 +1,76 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+
+body {
+    background: #f4f4f4;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 480px;
+}
+
+h1 { text-align: center; margin-bottom: 1rem; font-size: 1.3rem; }
+
+.progresso {
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.pergunta {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.opcoes {
+    display: grid;
+    gap: 0.6rem;
+}
+
+.opcoes button {
+    text-align: left;
+    padding: 0.7rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.opcoes button:hover:not(:disabled) { background: #f0f0f0; }
+
+.opcoes button.correta { background: #eafaf1; border-color: #27ae60; color: #27ae60; font-weight: bold; }
+.opcoes button.errada { background: #fdecea; border-color: #c0392b; color: #c0392b; font-weight: bold; }
+.opcoes button:disabled { cursor: default; }
+
+.area-resultado { text-align: center; }
+
+.resultado-texto {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 1.2rem;
+}
+
+button#btnReiniciar {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.4rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button#btnReiniciar:hover { background: #1a252f; }
